@@ -1,0 +1,17 @@
+{
+  "name": "zero-trust-demo",
+  "version": "1.0.0",
+  "description": "Demo Zero Trust Authentication Model (Node + Express)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "uuid": "^9.0.0"
+  }
+}

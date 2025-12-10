@@ -1,0 +1,23 @@
+[
+  {
+    "id": "e14a581e-37b5-4eb9-9866-41c5fed75e17",
+    "username": "Ubivator",
+    "passwordHash": "$2b$10$gRb0Y18deGtBD6vmlVxLEePi5ZjTwe5bAiXWwxUrV2bbXET83cHRu",
+    "role": "admin",
+    "createdAt": "2025-12-10T16:52:17.881Z"
+  },
+  {
+    "id": "a1d86267-1ec3-48a1-ad67-41f7bbc583d8",
+    "username": "UserA",
+    "passwordHash": "$2b$10$KYh2eB53kBYt6l5.GKpOeOenkksIgt2js0hEpv/qaP83syl6ly9Cu",
+    "role": "user",
+    "createdAt": "2025-12-10T16:52:58.738Z"
+  },
+  {
+    "id": "18a20362-f9b0-4e79-afcb-99337f5794ad",
+    "username": "Userw",
+    "passwordHash": "$2b$10$f3HSo.Q.iANhv/Lnk8hi8.Hme3m7Bh9aaaQJL4nnGgZjNKqDNK0g6",
+    "role": "auditor",
+    "createdAt": "2025-12-10T17:05:45.333Z"
+  }
+]
